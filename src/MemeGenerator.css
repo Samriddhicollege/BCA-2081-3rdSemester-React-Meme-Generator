@@ -1,0 +1,78 @@
+.app-container {
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  background: #121212;
+  color: #eee;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #ff9800;
+}
+
+.upload-zone {
+  border: 2px dashed #555;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  background: #1e1e1e;
+}
+
+.inputs input {
+  margin: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  width: 250px;
+}
+
+.toolbar {
+  margin: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  align-items: center;
+}
+
+.meme-card {
+  position: relative;
+  display: inline-block;
+  margin-top: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.meme-image {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.meme-text {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: Impact, sans-serif;
+  text-shadow: 2px 2px 6px black;
+  text-align: center;
+  width: 90%;
+  word-wrap: break-word;
+}
+
+.download-btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: #ff9800;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.download-btn:hover {
+  background: #e68900;
+}
